@@ -1,0 +1,6 @@
+{
+  "name": "TubeLite",
+  "description": "Un clon de YouTube ligero y optimizado para dispositivos de gama baja como el LG K4 (2017), con soporte para subir videos, comentar y crear listas de reproducción.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
